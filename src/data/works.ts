@@ -20,10 +20,10 @@ export const works: Work[] = [
   {
     id: "02",
     number: "02",
-    title: "Real Estate",
+    title: "Informational",
     subtitle: "Reel 2026",
     tags: ["Motion Design", "Color Grading", "Sound Design"],
-    muxPlaybackId: "FVAoVC6GpZm6Nf01g3tOkDM402d00FctTUKDHm2w67rUmk",
+    muxPlaybackId: "LPogV8k3FUFd4PRixrTsgPwI5MAO2v5RMa7duXmvN00A",
   },
   {
     id: "03",
@@ -44,10 +44,10 @@ export const works: Work[] = [
   {
     id: "05",
     number: "05",
-    title: "Podcast",
+    title: "Real Estate",
     subtitle: "Reel 2026",
     tags: ["Motion Design", "Color Grading", "Sound Design"],
-    muxPlaybackId: "HniFH026FZcaFAAULLsQbKgfK487FIpct7ACwZ3acwm8",
+    muxPlaybackId: "FVAoVC6GpZm6Nf01g3tOkDM402d00FctTUKDHm2w67rUmk",
   },
   {
     id: "06",
